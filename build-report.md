@@ -1,12 +1,12 @@
 # Build report
 
-Last run: 2026-12-23 09:25 AWST — 36 article(s) in the edition.
+Last run: 2026-12-24 09:30 AWST — 32 article(s) in the edition.
 
 | Category | Feed | Status | New articles | Notes |
 |---|---|---|---|---|
-| Games | Rock Paper Shotgun — News | OK | 7 | fulltext failed for 'Ryn: And the Thread of Life is a metroidvania wearing the sk': 403 Client Error: Forbidden for url: https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-; fulltext failed for 'Schnudergoof is a beautifully incomprehensible collage of Y2': 403 Client Error: Forbidden fo |
+| Games | Rock Paper Shotgun — News | OK | 1 | fulltext failed for 'Hollow Knight: Silksong's next expansion Steelslayer sees Ho': 403 Client Error: Forbidden for url: https://www.rockpapershotgun.com/hollow-knight-silksongs-next-e |
 | Games | Rock Paper Shotgun — Reviews | OK | 0 |  |
-| Games | Eurogamer — News | OK | 6 | fulltext failed for 'Legend of Zelda movie gets a proper trailer, cast reveals, a': 403 Client Error: Forbidden for url: https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintend; fulltext failed for '"We broke some bones to reset them" - Marathon's Symbiosis u': 403 Client Error: Forbidden fo |
-| Games | Eurogamer — Reviews | OK | 1 | fulltext failed for 'World of Warcraft: Forever review': 403 Client Error: Forbidden for url: https://www.eurogamer.net/world-of-warcraft-forever-review |
-| World News | BBC News — World | OK | 18 |  |
-| Motorsport | Autosport | OK | 4 |  |
+| Games | Eurogamer — News | OK | 8 | fulltext failed for 'After suffering through two RPGs worth of Chadley, Final Fan': 403 Client Error: Forbidden for url: https://www.eurogamer.net/final-fantasy-7-revelation-chadley-ho; fulltext failed for 'Hollow Knight: Silksong's second free expansion, Steelslayer': 403 Client Error: Forbidden fo |
+| Games | Eurogamer — Reviews | OK | 0 |  |
+| World News | BBC News — World | OK | 20 |  |
+| Motorsport | Autosport | OK | 3 |  |
